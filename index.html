@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel IT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Travel IT</h1>
+<p>Планирование путешествий</p>
+<form>
+<label>Город назначения <input name="city" required></label>
+<label>Дата поездки <input type="date" name="date" required></label>
+<button type="submit">Сохранить маршрут</button>
+</form>
+<p id="result" aria-live="polite"></p>
+</main>
+<script>
+document.querySelector('form').addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(event.target);
+  document.querySelector('#result').textContent = `Маршрут: ${data.get('city')}, ${data.get('date')}`;
+});
+</script>
+</body>
+</html>

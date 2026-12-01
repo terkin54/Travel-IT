@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #edf3fa; margin: 0; }
+main { max-width: 640px; margin: 40px auto; padding: 24px; background: white; border-radius: 12px; }
+label { display: block; margin: 16px 0; }
+input, button { padding: 8px; }
+button { background: #2463a7; color: white; border: 0; border-radius: 4px; }
